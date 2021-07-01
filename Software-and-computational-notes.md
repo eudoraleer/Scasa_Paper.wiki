@@ -9,7 +9,8 @@ Polyester v1.24.0 is used to generate the simulated data in R. Human transcripto
 Gene quantification of Alevin follows exactly the instruction to run the RNA sequencing of the CITE-seq data in the Alevin tutorial website (https://combine-lab.github.io/alevin-tutorial/2020/alevin-features/). Scasa applies the same parameters used for Alevin with the Human transcriptome reference UCSC hg38.
 
 ### 2. Parameter settings of the public tools used in the study
-#Parameter settings to run Polyester to generate simulated data
+```sh
+# Parameter settings to run Polyester to generate simulated data
 # biasModel="cdnaf" #where the object cdnaf of original cdnaf.rda file (located in polyester/data/ of the polyester package) is replaced by the 3 prime bias model described in the manuscript, and also provided in the Scasa github.
 # transcript_fasta_input="cdna.fa" #contain the fasta of transcripts for simulation
 # truecount_input is the matrix containing the true counts of the transcripts
@@ -25,8 +26,8 @@ simulate_experiment_countmat(transcript_fasta_input,
                                distr = 'normal',
                                strand_specific = TRUE,
                                error_rate = 0 , bias=biasModel)
-#### Parameter settings to run public tools for the simulated data
 
+#### Parameter settings to run public tools for the simulated data
 ### #Input:
 read1="Allcells/test_allCells_L001_R1_001.fastq.gz"
 read2="Allcells/test_allCells_L001_R2_001.fastq.gz"
